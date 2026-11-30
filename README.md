@@ -2,7 +2,6 @@
 
 ### Backend Developer - Egypt, Kafr EL-Shiekh
 
-Building SaaS.
 
 ## Connect with me
 
@@ -10,7 +9,7 @@ Building SaaS.
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=php,css,laravel,html,bootstrap,mysql)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=php,css,laravel,html,bootstrap,mysql,java,c#,c++,python,tailwind)](https://skillicons.dev)
 
 ## GitHub Stats
 
