@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mostafa Hegazy
 
-### Backend Developer - Egypt, Kafr EL-Shiekh
+### Backend Developer
 
 
 ## Connect with me
